@@ -6,7 +6,7 @@ A responsive, animated fitness web app that dynamically generates personalized w
 
 ---
 
-## 🚀 Features
+##  Features
 
 - 💪 Custom workout generation based on goals (strength, hypertrophy, endurance)
 - 🧠 Logic-driven exercise routines from categorized database
